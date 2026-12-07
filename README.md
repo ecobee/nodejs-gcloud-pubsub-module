@@ -31,7 +31,7 @@ dependency installation builds the package without formatting source files.
 
 ## Installation
 
-Requires Node.js 24 or newer. Development and CI use NestJS 11 and
+Requires Node.js 22 or newer. Development and CI use NestJS 11 and
 `@google-cloud/pubsub` 6.
 
 **Yarn**
